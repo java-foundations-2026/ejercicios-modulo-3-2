@@ -7,5 +7,19 @@ public class Actividad14 {
         double porcentajeDescuento = 10.0;
 
         // TODO: calcula subtotal, descuento y total final.
+        
+        //Calculo subtotal
+        double subtotal = precio * cantidad;
+        
+        //Calculo descuento
+        double descuento = subtotal / porcentajeDescuento;
+
+        //Calculo total final
+        double totalFinal = subtotal - descuento;
+        
+        System.out.println("Subtotal: " + subtotal);
+        System.out.println("Descuento: " + descuento);
+        System.out.println("Total final: " + totalFinal);
+        
     }
 }

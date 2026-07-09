@@ -5,5 +5,9 @@ public class Actividad13 {
         double celsius = 25.0;
 
         // TODO: aplica la formula de conversion.
+        
+        double fahrenheit = (celsius * 1.8) + 32;
+        
+        System.out.println("Fahrenheit: " + fahrenheit);
     }
 }

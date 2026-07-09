@@ -5,5 +5,12 @@ public class Actividad08 {
         int minutos = 135;
 
         // TODO: calcula horas completas y minutos restantes.
+        
+        int horas = minutos / 60;
+        int minutosRestantes = minutos % 60 ;
+        
+        
+        System.out.println("Horas: " + horas);
+        System.out.println("Minutos restantes: " + minutosRestantes);
     }
 }

@@ -6,5 +6,15 @@ public class Actividad10 {
         double pi = 3.1416;
 
         // TODO: calcula perimetro y area.
+        
+        //Area del circulo        
+        double area = pi * (radio * radio);
+        //Perimetro del circulo
+        double perimetro = 2 * pi * radio;
+        
+        //imprime resultados
+        System.out.println("Perimetro: " + perimetro);
+        System.out.println("Area: " + area);
+        
     }
 }
