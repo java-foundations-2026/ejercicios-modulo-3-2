@@ -7,5 +7,12 @@ public class Actividad15 {
         int tiempoRestante = 45;
 
         // TODO: monedas valen 10, enemigos 100 y cada segundo restante 2.
+        int puntosMonedas = monedas * 10;
+        int puntosEnemigos = enemigosDerrotados * 100;
+        int puntosPorTiempo = tiempoRestante * 2;
+        
+        int total = puntosMonedas + puntosEnemigos + puntosPorTiempo;
+        
+        System.out.println("Puntuacion final: " + total);
     }
 }
