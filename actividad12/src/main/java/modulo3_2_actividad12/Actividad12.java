@@ -7,5 +7,12 @@ public class Actividad12 {
         double bono = 50.0;
 
         // TODO: calcula el sueldo semanal total.
+        double sueldoBase = horasTrabajadas * pagoPorHora;
+        double total = sueldoBase + bono;
+
+        System.out.println("Sueldo base: " + sueldoBase);
+        System.out.println("Bono: " + bono);
+        System.out.println("Total: " + total);
+        
     }
 }

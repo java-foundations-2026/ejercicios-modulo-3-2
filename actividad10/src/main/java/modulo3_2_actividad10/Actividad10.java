@@ -6,5 +6,10 @@ public class Actividad10 {
         double pi = 3.1416;
 
         // TODO: calcula perimetro y area.
+        double perimetro = 2 * pi * radio;
+        double area = pi * radio * radio;
+
+        System.out.println("Perimetro: " + perimetro);
+        System.out.println("Area: " + area);
     }
 }
