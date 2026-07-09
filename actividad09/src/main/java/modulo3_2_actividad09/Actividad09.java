@@ -5,7 +5,9 @@ public class Actividad09 {
         double nota1 = 7.5;
         double nota2 = 8.0;
         double nota3 = 9.5;
-
+        
+        double promedio = (nota1 + nota2 + nota3) / 3.0;
+        System.out.println("Promedio: " +promedio);
         // TODO: calcula el promedio.
     }
 }

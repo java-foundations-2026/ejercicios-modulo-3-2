@@ -5,6 +5,8 @@ public class Actividad06 {
         int base = 8;
         int altura = 5;
 
+        int area = base * altura;
+        System.out.println("Area: " +area);
         // TODO: calcula e imprime el area.
     }
 }
