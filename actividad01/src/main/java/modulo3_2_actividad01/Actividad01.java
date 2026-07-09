@@ -5,7 +5,7 @@ public class Actividad01 {
         byte habitantes = 200;
         short distancia = 40000;
 
-        System.out.println("Habitantes: " + habitantes);
-        System.out.println("Distancia: " + distancia);
+        System.out.println("habitantes: " + habitantes);
+        System.out.println("distancia: " + distancia);
     }
 }
